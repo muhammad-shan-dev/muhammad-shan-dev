@@ -4,6 +4,8 @@
 
 ### Full Stack Developer · MERN Stack, Next.js & AI
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-m--shan--dev.vercel.app-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://m-shan-dev.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-shan1)
 [![Email](https://img.shields.io/badge/Email-raoshan232%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raoshan232@gmail.com)
 [![AppSqueeze](https://img.shields.io/badge/Company-AppSqueeze-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.appsqueeze.com/)
 
@@ -24,6 +26,8 @@ Full Stack Developer specializing in the **MERN stack**, **Next.js**, and **AI-p
 
 | Project | What it is | Links |
 |---|---|---|
+| **VoiGu iOS App** | Five-minute language-learning app for iPhone and iPad featuring 70+ languages, AI tutor Gu, bite-sized lessons, mini-games, daily streaks, and pronunciation feedback. | [App Store](https://apps.apple.com/us/app/voigu/id6761822338) |
+| **Appsqueeze Technologies** | Corporate website presenting Appsqueeze Technologies, its team, careers, and scalable technology solutions. | [Live](https://www.appsqueeze.com/) |
 | **AI SaaS Platform** | Full-stack AI SaaS application with OpenAI integration and recurring Stripe subscriptions built with Next.js, Tailwind CSS, and Vercel. | [Code](https://github.com/ShanAppsqueeze/AI-SaaS-Project) |
 | **Role-Based E-Commerce** | E-commerce platform with role-based access control (RBAC), user authentication, and store management. | [Code](https://github.com/ShanAppsqueeze/Role-Based-E-com) |
 | **E-Commerce Bags Store** | Online storefront for bags featuring product browsing and an interactive shopping experience. | [Code](https://github.com/ShanAppsqueeze/Ecommerce-Bags) |
