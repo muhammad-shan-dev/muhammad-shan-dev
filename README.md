@@ -2,35 +2,34 @@
 
 # Hi, I'm Muhammad Shan 👋
 
-### Full Stack Developer · MERN Stack, Next.js & AI
+### Full Stack & Mobile Developer · MERN Stack, React Native, Next.js & AI
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-m--shan--dev.vercel.app-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://m-shan-dev.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-shan1)
-[![Email](https://img.shields.io/badge/Email-raoshan232%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raoshan232@gmail.com)
-[![AppSqueeze](https://img.shields.io/badge/Company-AppSqueeze-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.appsqueeze.com/)
+[![Email](https://img.shields.io/badge/Email-shanrao1077%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shanrao1077@gmail.com)
 
 </div>
 
 ---
 
-Full Stack Developer specializing in the **MERN stack**, **Next.js**, and **AI-powered web applications**. I build fast, scalable products end to end—from database architecture and secure REST APIs to responsive user interfaces—currently crafting web solutions at **AppSqueeze**.
+Full Stack & Mobile Developer with **3+ years of experience** building web and cross-platform mobile products end to end with the **MERN stack**, **React Native**, **Next.js**, and **AI integrations**. Currently building React and React Native applications at **OTHTECH** (previously Full Stack MERN Developer at **Appsqueeze Technologies**).
 
-- ⚛️ **Full-Stack Web Apps** — Production interfaces and server-rendered apps with React, Next.js, and Tailwind CSS
-- 🧩 **Backend & APIs** — Clean REST APIs, role-based access control (RBAC), and JWT authentication with Node.js, Express, and MongoDB
+- 📱 **Cross-Platform Mobile Apps** — Shipping iOS & Android apps with React Native, including live App Store releases
+- ⚛️ **Full-Stack Web Apps** — Responsive, production-ready interfaces and SSR apps with React, Next.js, and Tailwind CSS
+- 🧩 **Backend & APIs** — Secure REST APIs, role-based access control (RBAC), and JWT authentication with Node.js, Express, and MongoDB
 - 🤖 **AI & SaaS Features** — Integrating OpenAI APIs, Stripe recurring billing, and Firebase/Vercel deployments
-- 🛠️ **Engineering Workflow** — Clean version control, API testing, and iterative shipping with Git and Postman
 
 ---
 
-### 🧪 Featured Projects
+### 🚀 Featured & Live Projects
 
 | Project | What it is | Links |
 |---|---|---|
-| **VoiGu iOS App** | Five-minute language-learning app for iPhone and iPad featuring 70+ languages, AI tutor Gu, bite-sized lessons, mini-games, daily streaks, and pronunciation feedback. | [App Store](https://apps.apple.com/us/app/voigu/id6761822338) |
-| **Appsqueeze Technologies** | Corporate website presenting Appsqueeze Technologies, its team, careers, and scalable technology solutions. | [Live](https://www.appsqueeze.com/) |
-| **AI SaaS Platform** | Full-stack AI SaaS application with OpenAI integration and recurring Stripe subscriptions built with Next.js, Tailwind CSS, and Vercel. | [Code](https://github.com/ShanAppsqueeze/AI-SaaS-Project) |
-| **Role-Based E-Commerce** | E-commerce platform with role-based access control (RBAC), user authentication, and store management. | [Code](https://github.com/ShanAppsqueeze/Role-Based-E-com) |
-| **E-Commerce Bags Store** | Online storefront for bags featuring product browsing and an interactive shopping experience. | [Code](https://github.com/ShanAppsqueeze/Ecommerce-Bags) |
+| **VoiGu iOS App** | 5-minute iOS & iPad language-learning app supporting 70+ languages with an AI tutor. | [App Store](https://apps.apple.com/us/app/voigu/id6761822338) |
+| **Appsqueeze Technologies** | Corporate web platform built for Appsqueeze Technologies. | [Live](https://www.appsqueeze.com/) |
+| **AI SaaS Platform** | Full-stack AI SaaS application with OpenAI integration and recurring Stripe subscriptions built with Next.js, Tailwind CSS, and Vercel. | [Code](https://github.com/muhammad-shan-dev/AI-SaaS-Project) |
+| **Role-Based E-Commerce** | E-commerce platform with role-based access control (RBAC), user authentication, and store management. | [Code](https://github.com/muhammad-shan-dev/Role-Based-E-com) |
+| **E-Commerce Bags Store** | Online storefront for bags featuring product browsing and an interactive shopping experience. | [Code](https://github.com/muhammad-shan-dev/Ecommerce-Bags) |
 
 ---
 
@@ -38,6 +37,7 @@ Full Stack Developer specializing in the **MERN stack**, **Next.js**, and **AI-p
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
@@ -55,4 +55,4 @@ Full Stack Developer specializing in the **MERN stack**, **Next.js**, and **AI-p
 
 ### 📫 Get in touch
 
-Reach me at **[raoshan232@gmail.com](mailto:raoshan232@gmail.com)** — happy to connect on full-stack projects, collaborations, or remote opportunities.
+Reach me at **[shanrao1077@gmail.com](mailto:shanrao1077@gmail.com)** or connect on **[LinkedIn](https://www.linkedin.com/in/muhammad-shan1)** — always happy to connect on full-stack/mobile projects or remote opportunities.
