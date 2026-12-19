@@ -1,16 +1,54 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**ShanAppsqueeze/ShanAppsqueeze** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Muhammad Shan 👋
 
-Here are some ideas to get you started:
+### Full Stack Developer · MERN Stack, Next.js & AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Email](https://img.shields.io/badge/Email-raoshan232%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raoshan232@gmail.com)
+[![AppSqueeze](https://img.shields.io/badge/Company-AppSqueeze-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.appsqueeze.com/)
+
+</div>
+
+---
+
+Full Stack Developer specializing in the **MERN stack**, **Next.js**, and **AI-powered web applications**. I build fast, scalable products end to end—from database architecture and secure REST APIs to responsive user interfaces—currently crafting web solutions at **AppSqueeze**.
+
+- ⚛️ **Full-Stack Web Apps** — Production interfaces and server-rendered apps with React, Next.js, and Tailwind CSS
+- 🧩 **Backend & APIs** — Clean REST APIs, role-based access control (RBAC), and JWT authentication with Node.js, Express, and MongoDB
+- 🤖 **AI & SaaS Features** — Integrating OpenAI APIs, Stripe recurring billing, and Firebase/Vercel deployments
+- 🛠️ **Engineering Workflow** — Clean version control, API testing, and iterative shipping with Git and Postman
+
+---
+
+### 🧪 Featured Projects
+
+| Project | What it is | Links |
+|---|---|---|
+| **AI SaaS Platform** | Full-stack AI SaaS application with OpenAI integration and recurring Stripe subscriptions built with Next.js, Tailwind CSS, and Vercel. | [Code](https://github.com/ShanAppsqueeze/AI-SaaS-Project) |
+| **Role-Based E-Commerce** | E-commerce platform with role-based access control (RBAC), user authentication, and store management. | [Code](https://github.com/ShanAppsqueeze/Role-Based-E-com) |
+| **E-Commerce Bags Store** | Online storefront for bags featuring product browsing and an interactive shopping experience. | [Code](https://github.com/ShanAppsqueeze/Ecommerce-Bags) |
+
+---
+
+### 🛠 Tech I use
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+---
+
+### 📫 Get in touch
+
+Reach me at **[raoshan232@gmail.com](mailto:raoshan232@gmail.com)** — happy to connect on full-stack projects, collaborations, or remote opportunities.
