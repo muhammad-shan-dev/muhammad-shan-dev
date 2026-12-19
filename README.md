@@ -12,7 +12,7 @@
 
 ---
 
-Full Stack & Mobile Developer with **3+ years of experience** building web and cross-platform mobile products end to end with the **MERN stack**, **React Native**, **Next.js**, and **AI integrations**. Currently building React and React Native applications at **OTHTECH** (previously Full Stack MERN Developer at **Appsqueeze Technologies**).
+Full Stack & Mobile Developer with **4 years of experience** building web and cross-platform mobile products end to end with the **MERN stack**, **React Native**, **Next.js**, and **AI integrations**. Currently building React and React Native applications at **OTHTECH** (previously Full Stack MERN Developer at **Appsqueeze Technologies**).
 
 - 📱 **Cross-Platform Mobile Apps** — Shipping iOS & Android apps with React Native, including live App Store releases
 - ⚛️ **Full-Stack Web Apps** — Responsive, production-ready interfaces and SSR apps with React, Next.js, and Tailwind CSS
